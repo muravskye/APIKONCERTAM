@@ -1,0 +1,6 @@
+@ConcertBookingAPI_HostAddress = http://localhost:5085
+
+GET {{ConcertBookingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

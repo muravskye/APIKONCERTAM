@@ -1,0 +1,8 @@
+/Users/kristians/ConcertBookingAPI/ConcertBookingAPI/obj/Debug/net10.0/ConcertBookingAPI.csproj.AssemblyReference.cache
+/Users/kristians/ConcertBookingAPI/ConcertBookingAPI/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/kristians/ConcertBookingAPI/ConcertBookingAPI/obj/Debug/net10.0/ConcertBookingAPI.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kristians/ConcertBookingAPI/ConcertBookingAPI/obj/Debug/net10.0/ConcertBookingAPI.AssemblyInfoInputs.cache
+/Users/kristians/ConcertBookingAPI/ConcertBookingAPI/obj/Debug/net10.0/ConcertBookingAPI.AssemblyInfo.cs
+/Users/kristians/ConcertBookingAPI/ConcertBookingAPI/obj/Debug/net10.0/ConcertBookingAPI.csproj.CoreCompileInputs.cache
+/Users/kristians/ConcertBookingAPI/ConcertBookingAPI/obj/Debug/net10.0/ConcertBookingAPI.MvcApplicationPartsAssemblyInfo.cs
+/Users/kristians/ConcertBookingAPI/ConcertBookingAPI/obj/Debug/net10.0/ConcertBookingAPI.MvcApplicationPartsAssemblyInfo.cache
